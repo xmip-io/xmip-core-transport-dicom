@@ -3,7 +3,7 @@ name = "xmip-core-transport-dicom"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-repository = "https://github.com/IlleNilsson/xmip-core-transport-dicom"
+repository = "https://github.com/xmip-io/xmip-core-transport-dicom"
 description = "DICOM transport: the DIMSE upper layer over TCP — an association, a C-STORE whose data set is one Stream, a release; a Receive Location is the storage SCP, a Send Location the SCU. A xmip-core-transport technology."
 publish.workspace = true
 
